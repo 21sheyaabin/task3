@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Task 3 — Table and Form</title>
+  <link rel="stylesheet" href="styles.css"> <!-- общие стили -->
+  <link rel="stylesheet" href="task3.css">   <!-- стили для таблицы и формы -->
+</head>
+<body>
+  <!-- Header -->
+  <div class="site-header">
+    <h1>Task 3 — Table and Form</h1>
+  </div>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="file:///C:/Users/Asan/Documents/assigment2/task1/index.html">Home</a>
+    <a href="file:///C:/Users/Asan/Documents/assigment2/task2/index.html">Tribute Page</a>
+    <a href="file:///C:/Users/Asan/Documents/assigment2/task3/index.html">Table & Form</a>
+    <a href="file:///C:/Users/Asan/Documents/assigment2/task4/index.html">Wireframes</a>
+  </div>
+
+
+  <!-- Table -->
+  <h2 id="grades-heading">Student Grades</h2>
+  <table class="grades-table">
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Alya</td>
+      <td>Math</td>
+      <td>88</td>
+    </tr>
+    <tr class="highlight-row">
+      <td>Bek</td>
+      <td>Physics</td>
+      <td>95</td>
+    </tr>
+    <tr>
+      <td>Gulnara</td>
+      <td>Computer Science</td>
+      <td>92</td>
+    </tr>
+    <tr>
+      <td>Daniyar</td>
+      <td>English</td>
+      <td>85</td>
+    </tr>
+  </table>
+
+  <!-- Form -->
+  <h2 style="text-align:center;">Feedback Form</h2>
+  <div class="form-wrapper" id="feedback-form">
+    <form>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email">
+
+      <label for="role">Role</label>
+      <select id="role" name="role">
+        <option>Student</option>
+        <option>Teacher</option>
+        <option>Other</option>
+      </select>
+
+      <label>Would you recommend this course?</label>
+      <input type="radio" name="recommend" value="yes"> Yes
+      <input type="radio" name="recommend" value="no"> No
+
+      <label for="comments">Comments</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <div class="site-footer">
+    <p>&copy; 2025 — Assignment 2</p>
+  </div>
+</body>
+</html>
